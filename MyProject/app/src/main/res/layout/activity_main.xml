@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    tools:ignore="HardcodedText,Autofill">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView android:id="@+id/view1" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Student Assignment" android:textSize="24sp" android:textStyle="bold"
+            android:layout_gravity="center" android:layout_marginBottom="20dp" android:textColor="#212121"/>
+
+        <ImageView android:id="@+id/view2" android:layout_width="100dp" android:layout_height="100dp"
+            android:src="@android:drawable/ic_menu_myplaces" android:layout_gravity="center"
+            android:contentDescription="User Icon" android:layout_marginBottom="15dp" />
+
+        <TextView android:id="@+id/view3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Full Name:" android:textColor="#212121"/>
+        <EditText android:id="@+id/view4" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Type name" android:inputType="textPersonName" android:minHeight="48dp" android:textColor="#000000"/>
+
+        <TextView android:id="@+id/view5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Email:" android:textColor="#212121"/>
+        <EditText android:id="@+id/view6" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="mail@test.com" android:inputType="textEmailAddress" android:minHeight="48dp" android:textColor="#000000"/>
+
+        <TextView android:id="@+id/view7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Phone:" android:textColor="#212121"/>
+        <EditText android:id="@+id/view8" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="03001234567" android:inputType="phone" android:minHeight="48dp" android:textColor="#000000"/>
+
+        <TextView android:id="@+id/view9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Password:" android:textColor="#212121"/>
+        <EditText android:id="@+id/view10" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Password" android:inputType="textPassword" android:minHeight="48dp" android:textColor="#000000"/>
+
+        <RadioGroup android:id="@+id/view12" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="10dp">
+            <RadioButton android:id="@+id/view13" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Male" />
+            <RadioButton android:id="@+id/view14" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Female" />
+        </RadioGroup>
+
+        <CheckBox android:id="@+id/view16" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Java" />
+        <CheckBox android:id="@+id/view17" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Android" />
+
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/view18" android:layout_width="wrap_content"
+            android:layout_height="48dp" android:text="Accept Terms" android:layout_marginTop="10dp" />
+
+        <RatingBar android:id="@+id/view19" style="?android:attr/ratingBarStyleSmall"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:numStars="5" android:layout_marginTop="15dp" />
+
+        <Button android:id="@+id/view20" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SUBMIT ASSIGNMENT" android:layout_gravity="center" android:layout_marginTop="25dp"
+            android:backgroundTint="#008577" android:minHeight="48dp" android:paddingLeft="30dp" android:paddingRight="30dp"/>
+
+    </LinearLayout>
+</ScrollView>
